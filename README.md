@@ -2,15 +2,21 @@
 
 Un lanzador de juegos para usar desde el sofá con mando, teclado o ratón.
 
-## Windows x64 · Actualización 2
+## Windows x64 · Actualización 3
 
 **Requiere una instalación anterior de Butaca para Windows con su acceso directo original.** Este archivo es un parche, no un instalador independiente. No incluye juegos, archivos de consola, emuladores ni partidas.
+
+**Desde Butaca 2** cierra el juego, abre Opciones → Actualizar Butaca y confirma. Cuando termine, cierra la ventana y abre Butaca desde el escritorio.
+
+### Actualización manual
 
 1. Cierra el juego y la pestaña de Butaca. Espera unos segundos.
 2. Descarga [Butaca-Windows-x64.exe](https://github.com/marcllort/butaca/releases/latest/download/Butaca-Windows-x64.exe) y comprueba su SHA-256 en la publicación. El ejecutable no tiene firma Authenticode.
 3. Ábrelo y confirma la actualización. Para volver a jugar usa el acceso directo Butaca del escritorio. Conserva la carpeta de instalación original.
 
-En la pantalla principal pulsa Jugar. Si tienes varios juegos, baja a la fila inferior y usa izquierda o derecha. Opciones reúne los controles, la imagen, las partidas, la guía y las actualizaciones.
+Usa izquierda o derecha para elegir una carátula. Pulsa Intro, el botón inferior del mando o haz clic para jugar. Opciones reúne los controles, la imagen, las partidas, la guía y las actualizaciones.
+
+Para importar imágenes opcionales, extrae el paquete local completo y abre el parche junto a la carpeta Arte. El selector funciona también sin imágenes.
 
 ### Juegos locales
 
