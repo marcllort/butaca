@@ -2,11 +2,11 @@
 
 Un lanzador de juegos para usar desde el sofá con mando, teclado o ratón.
 
-## Windows x64 · Actualización 3
+## Windows x64 · Actualización 4
 
 **Requiere una instalación anterior de Butaca para Windows con su acceso directo original.** Este archivo es un parche, no un instalador independiente. No incluye juegos, archivos de consola, emuladores ni partidas.
 
-**Desde Butaca 2** cierra el juego, abre Opciones → Actualizar Butaca y confirma. Cuando termine, cierra la ventana y abre Butaca desde el escritorio.
+**Desde Butaca 2 o 3** cierra el juego, abre Opciones → Actualizar Butaca y confirma. Cuando termine, cierra la ventana y abre Butaca desde el escritorio.
 
 ### Actualización manual
 
@@ -17,6 +17,12 @@ Un lanzador de juegos para usar desde el sofá con mando, teclado o ratón.
 Usa izquierda o derecha para elegir una carátula. Pulsa Intro, el botón inferior del mando o haz clic para jugar. Opciones reúne los controles, la imagen, las partidas, la guía y las actualizaciones.
 
 Para importar imágenes opcionales, extrae el paquete local completo y abre el parche junto a la carpeta Arte. El selector funciona también sin imágenes.
+
+### Juegos de PC
+
+Cada vez que abres Butaca, busca juegos instalados de Steam, VALORANT y League of Legends. Los muestra en la misma fila que los demás juegos. Si acabas de instalar uno, cierra y vuelve a abrir Butaca. Las imágenes de Steam se leen de la caché local cuando están disponibles. La detección no envía tu biblioteca al canal de actualizaciones.
+
+Los juegos de PC se abren con Steam o Riot Client. Es posible que debas iniciar sesión o actualizar el juego. Cada título conserva sus propios controles y ajustes. Puedes usar el mando para elegirlo aunque necesites teclado y ratón para jugar.
 
 ### Juegos locales
 
