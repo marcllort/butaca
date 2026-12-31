@@ -2,19 +2,21 @@
 
 Un lanzador de juegos para usar desde el sofá con mando, teclado o ratón.
 
-## Windows x64 · Actualización 5
+## Windows x64 · Actualización 10
 
 **Requiere una instalación anterior de Butaca para Windows con su acceso directo original.** Este archivo es un parche, no un instalador independiente. No incluye juegos, archivos de consola, emuladores ni partidas.
 
-**Desde Butaca 2, 3 o 4** cierra el juego, abre Opciones → Actualizar Butaca y confirma. Cuando termine, cierra la ventana y abre Butaca desde el escritorio.
+Desde una versión anterior hay que instalar la 10 a mano una sola vez, con los pasos de abajo. A partir de la 10, Butaca se actualiza sola.
 
-### Actualización manual
+### Instalar esta versión
 
 1. Cierra el juego y la pestaña de Butaca. Espera unos segundos.
 2. Descarga [Butaca-Windows-x64.exe](https://github.com/marcllort/butaca/releases/latest/download/Butaca-Windows-x64.exe) y comprueba su SHA-256 en la publicación. El ejecutable no tiene firma Authenticode.
 3. Ábrelo y confirma la actualización. Para volver a jugar usa el acceso directo Butaca del escritorio. Conserva la carpeta de instalación original.
 
-En modo TV usa izquierda o derecha para elegir una carátula. Pulsa Intro, el botón inferior del mando o haz clic para jugar. Opciones reúne los controles, la imagen, las partidas, la guía y las actualizaciones.
+En modo TV usa izquierda o derecha para elegir una carátula. Pulsa Intro, el botón inferior del mando o haz clic para jugar. Opciones reúne los controles, la imagen, las partidas, el espacio en disco, la guía y las actualizaciones.
+
+Todo se maneja igual con mando, teclado o ratón. Con mando: cruceta o palanca izquierda para moverte, botón inferior para elegir, botón derecho para volver, ☰ para Opciones, botón izquierdo para marcar un favorito y palanca derecha para desplazarte. Escribir nombres o preguntas requiere teclado.
 
 Para importar imágenes opcionales, extrae el paquete local completo y abre el parche junto a la carpeta Arte. El selector funciona también sin imágenes.
 
@@ -36,7 +38,7 @@ Con la clave configurada y una sesión activa de Steam, Butaca consulta directam
 
 ### Juegos de PC
 
-Cada vez que abres Butaca, busca juegos instalados de Steam y Epic Games, VALORANT y League of Legends. Los muestra en la misma fila que los demás juegos. Si acabas de instalar uno, cierra y vuelve a abrir Butaca. Las imágenes de Steam se leen de la caché local cuando están disponibles. La detección no envía tu biblioteca al canal de actualizaciones.
+Cada vez que abres Butaca, busca juegos instalados de Steam y Epic Games, VALORANT y League of Legends. Los muestra en la misma fila que los demás juegos. Las imágenes de Steam se leen de la caché local cuando están disponibles. La detección no envía tu biblioteca al canal de actualizaciones.
 
 Los juegos de PC se abren con Steam, Epic Games Launcher o Riot Client. Es posible que debas iniciar sesión o actualizar el juego. Cada título conserva sus propios controles y ajustes. Puedes usar el mando para elegirlo aunque necesites teclado y ratón para jugar.
 
@@ -46,7 +48,17 @@ Para registrar varios títulos compatibles de una vez, coloca el parche junto a 
 
 ### Ajustes y partidas
 
-La precarga de shaders es opcional. Puede alargar el primer arranque y reducir algunas pausas durante la partida. Si falta memoria, inicia sin precargar. Opciones → Partidas de Ocarina permite guardar una copia e importar un ZIP de confianza con la misma estructura que la partida existente. Cierra el juego antes. La coincidencia de nombres no garantiza la compatibilidad del contenido.
+La precarga de shaders es opcional. Puede alargar el primer arranque y reducir algunas pausas durante la partida. Si falta memoria, inicia sin precargar.
+
+**Partidas guardadas** permite tener varias partidas por juego en Lichii y en MKW Recomp: guardar copias con nombre, cambiar entre ellas, empezar otra desde cero e importar un ZIP de confianza. Al cambiar, Butaca guarda antes tu progreso. También hace una copia automática al abrir un juego si la partida ha cambiado, y conserva las ocho últimas. Las partidas de Steam, Epic y Riot las gestiona cada plataforma.
+
+### Liberar espacio
+
+**Espacio en disco** muestra lo que ocupa cada juego y permite desinstalarlo. Siempre pregunta antes y conserva las partidas. Los juegos de Steam, Epic y Riot se desinstalan desde su plataforma.
+
+### Series y pelis
+
+Accesos a servicios oficiales, como RTVE Play, 3Cat, Pluto TV o Netflix, en tu navegador y con tu cuenta. **Enviar a la tele** abre la duplicación de pantalla de Windows, compatible con muchos Fire TV. El PC necesita Wi-Fi. Algunos servicios bloquean la imagen al duplicar. En ese caso usa su aplicación en la tele.
 
 ### Asistente opcional
 
@@ -60,6 +72,8 @@ El modo consulta usa la planificación de Antigravity. Si activas el modo sin co
 
 ### Actualizaciones
 
-Opciones → Actualizar Butaca consulta el [canal firmado](https://butaca-canal.mac12llm.workers.dev/stable.json). Cada actualización requiere confirmación. El lanzador verifica la firma Ed25519 del catálogo y los SHA-256 de las versiones publicadas. El canal solo distribuye metadatos. Los lanzadores se descargan desde este repositorio y las versiones compatibles de Lichii desde su proyecto oficial. La instalación anterior se conserva.
+Desde la versión 10, Butaca se actualiza sola. Al abrirla, y cada pocas horas mientras sigue abierta, consulta el [canal firmado](https://butaca-actualizaciones.mac12llm.workers.dev/stable.json), descarga la versión nueva y la deja preparada. Se usa la próxima vez que abras Butaca, o al momento con «Reiniciar y actualizar». Nunca cambia nada con un juego abierto en Lichii. Opciones → Buscar actualizaciones lo comprueba en ese instante.
+
+Antes de instalar, el lanzador verifica la firma Ed25519 del canal y el SHA-256 de cada archivo. Los lanzadores se descargan desde este repositorio y las versiones compatibles de Lichii desde su proyecto oficial. La versión anterior, los juegos y las partidas se conservan.
 
 Linux y macOS aún no tienen una descarga en este repositorio.
