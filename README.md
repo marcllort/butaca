@@ -2,11 +2,11 @@
 
 Un lanzador de juegos para usar desde el sofá con mando, teclado o ratón.
 
-## Windows x64 · Actualización 11
+## Windows x64 · Actualización 13
 
 **Requiere una instalación anterior de Butaca para Windows con su acceso directo original.** Este archivo es un parche, no un instalador independiente. No incluye juegos, archivos de consola, emuladores ni partidas.
 
-Si ya tienes la 10, no hagas nada: Butaca se actualiza sola. Desde una versión anterior hay que instalar la 11 a mano una sola vez, con los pasos de abajo.
+Si ya tienes la 10 o una posterior, no hagas nada: Butaca se actualiza sola. Desde una versión anterior hay que instalar la 13 a mano una sola vez, con los pasos de abajo.
 
 ### Instalar esta versión
 
