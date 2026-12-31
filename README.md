@@ -2,15 +2,15 @@
 
 Un lanzador de juegos para usar desde el sofá con mando, teclado o ratón.
 
-## Windows x64 · Actualización 10
+## Windows x64 · Actualización 11
 
 **Requiere una instalación anterior de Butaca para Windows con su acceso directo original.** Este archivo es un parche, no un instalador independiente. No incluye juegos, archivos de consola, emuladores ni partidas.
 
-Desde una versión anterior hay que instalar la 10 a mano una sola vez, con los pasos de abajo. A partir de la 10, Butaca se actualiza sola.
+Si ya tienes la 10, no hagas nada: Butaca se actualiza sola. Desde una versión anterior hay que instalar la 11 a mano una sola vez, con los pasos de abajo.
 
 ### Instalar esta versión
 
-1. Cierra el juego y la pestaña de Butaca. Espera unos segundos.
+1. Cierra el juego y Butaca. Espera unos segundos.
 2. Descarga [Butaca-Windows-x64.exe](https://github.com/marcllort/butaca/releases/latest/download/Butaca-Windows-x64.exe) y comprueba su SHA-256 en la publicación. El ejecutable no tiene firma Authenticode.
 3. Ábrelo y confirma la actualización. Para volver a jugar usa el acceso directo Butaca del escritorio. Conserva la carpeta de instalación original.
 
@@ -27,6 +27,14 @@ Si no detecta un mando, Butaca abre el escritorio la primera vez. Puedes cambiar
 - Pulsa Ctrl + K, escribe un título y pulsa Intro para abrir el primer resultado. También puedes usar las flechas y pulsar Intro.
 - Selecciona una carátula con un clic o las flechas y pulsa la estrella para guardarla. Haz doble clic para jugar o usa el botón Jugar.
 - Filtra por plataforma, favoritos o recientes. En modo TV basta un clic o el botón inferior del mando para jugar.
+
+### Ventana
+
+Butaca se abre en su propia ventana, con Microsoft Edge o Google Chrome. Si no encuentra ninguno, usa una pestaña de tu navegador.
+
+- **Pantalla completa:** botón ⤢ de la cabecera, F11 u Opciones. Butaca recuerda tu elección.
+- **Al jugar:** Butaca se minimiza al abrir un juego y vuelve cuando lo cierras. En Opciones puedes elegir que se quede abierta. Los juegos de Steam, Epic y Riot también la minimizan, pero al terminar tienes que volver tú desde la barra de tareas.
+- **Minimizar** y **Cerrar Butaca** están en Opciones, también con el mando. Si vuelves a abrir el acceso directo, aparece la ventana que ya tenías.
 
 ### Amigos
 
